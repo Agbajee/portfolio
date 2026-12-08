@@ -13,6 +13,9 @@
         <h1 class="case-study-title">{{ project.title }}</h1>
         <p class="case-study-summary">{{ project.summary }}</p>
         <p class="case-study-summary">{{ project.summarySecondary }}</p>
+        <p v-if="project.appStoreUrl" class="case-study-summary">
+          <a :href="project.appStoreUrl">View Swype on the App Store</a>
+        </p>
         <div class="case-study-tags">
           <span v-for="tag in project.tags" :key="tag" class="tag">{{ tag }}</span>
         </div>

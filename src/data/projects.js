@@ -3,9 +3,10 @@ export const projects = [
     number: '01',
     slug: 'gamified-short-form-video-backend',
     title: 'Swype — Short-Form Social Video Platform',
-    stage: 'In Development',
+    stage: 'Live on the App Store',
+    appStoreUrl: 'https://apps.apple.com/ng/app/the-swype-app/id6758402676',
     visualType: 'DEVHQ Product',
-    summary: 'Developing Swype, a DEVHQ short-form social video application with a Flutter mobile client and Laravel backend, combining content discovery, social interactions, media processing, and wallet/reward functionality.',
+    summary: 'Built the Flutter app and Laravel backend for Swype, a short-form video platform from DEVHQ. The app is live on the App Store and combines content discovery, social interactions, and creator rewards.',
     summarySecondary: 'The platform uses API-driven architecture, asynchronous processing, transactional safeguards, and cloud media delivery to support a responsive mobile-first experience.',
     tags: ['Flutter', 'Laravel', 'MySQL', 'REST APIs', 'AWS S3 / CDN'],
     metrics: [
@@ -14,7 +15,7 @@ export const projects = [
       { value: 'CDN', label: 'Media Delivery' }
     ],
     challenge: 'Connect content discovery and social interactions with media processing and wallet/reward workflows while validating account access and sensitive transactions.',
-    solution: 'Developing a Flutter client connected to Laravel REST APIs, with queue-backed media processing, object storage, CDN delivery, and transaction-aware wallet services.',
+    solution: 'Built a Flutter client backed by Laravel REST APIs, with queue-backed media processing, object storage, CDN delivery, and transaction-aware wallet services.',
     impact: [
       'Content feeds, search, comments, replies, and social interactions',
       'Account authentication, authorization, and request validation',
